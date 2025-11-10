@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="/Style.css">
+</head>
+<body>
+    <div class="grid-background"></div>
+    <h1>Calculator</h1>
+    <div class="container">
+        <div class="calculator">
+            <div class="input">
+                <input type="text" id="input" placeholder="0000000000000">
+            </div>
+            <div class="btns">
+                <div class="row">
+                    <button class="specailbtn" onclick="doclear()">AC</button>
+                    <button onclick="doDivide()">/</button>
+                    <button onclick="doMultiply()">*</button>
+                    <button onclick="dosub()">-</button>
+                </div>
+                <div class="row">
+                    <button onclick="getElement(this)">9</button>
+                    <button onclick="getElement(this)">8</button>
+                    <button onclick="getElement(this)">7</button>
+                    <button onclick="doadd()">+</button>
+                </div>
+                <div class="row">
+                    <button onclick="getElement(this)">6</button>
+                    <button onclick="getElement(this)">5</button>
+                    <button onclick="getElement(this)">4</button>
+                    <button onclick="getElement(this)">0</button>
+                </div>
+                <div class="row">
+                    <button onclick="getElement(this)">3</button>
+                    <button onclick="getElement(this)">2</button>
+                    <button onclick="getElement(this)">1</button>
+                    <button class="specailbtn" onclick="dooper()">=</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/Script.js"></script>
+</body>
+</html>

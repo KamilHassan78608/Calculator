@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+
+.grid-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0.1) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.grid-background::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, transparent, rgba(0, 0, 0, 0.9));
+}
+
+.container{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    /* color: rgba(220, 86, 38); */
+    color: rgb(19, 108, 108);
+    z-index: 1000;
+    position: fixed;
+    top: 50px;
+    left: 35%;
+    font-size: 100px;
+    border-bottom: 5px solid rgb(19, 108, 108);
+}
+
+
+.calculator{
+    height: 400px;
+    width: 300px;
+    box-shadow: 0px 0px 10px 0px rgba(220, 86, 38);
+    background-color: black;
+    border-radius: 20px;
+    padding: 10px;
+    transition: all 0.5s ease-in-out;
+}
+
+.calculator:hover{
+    box-shadow: 0px 0px 20px 0px cyan;
+    transform: scale(1.01);
+}
+
+.input{
+    margin: 10px;
+    height: 50px;
+}
+
+input{
+    height: 100%;
+    width: 100%;
+    font-size: 35px;
+    text-align: right;
+    font-weight: 900;
+    outline: none;
+    background-color: rgb(88, 106, 123);
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px 0px #ccc;
+    border: none;
+}
+
+.btns{
+    margin: 10px;
+    margin-top: 40px;
+}
+
+.row{
+    margin-top: 18px;
+    display: flex;
+    justify-content: space-between;
+}
+
+button{
+    height: 50px;
+    width: 50px;
+    padding: 2px;
+    font-weight: 900;
+    font-size: 20px;
+    background-color: rgb(88, 106, 123);
+    box-shadow: 0px 0px 5px 0px #ccc;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+    text-align: center;
+}
+
+.specailbtn{
+    background-color: rgba(220, 86, 38, 0.907);
+    box-shadow: 0px 0px 10px 0px rgba(220, 86, 38);
+}
+
+.specailbtn:hover{
+    background-color: cyan;
+}
+
+button:hover{
+    box-shadow: 0px 0px 20px 0px #ccc;
+    background-color: rgba(220, 86, 38);
+}
